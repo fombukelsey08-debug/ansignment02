@@ -1,0 +1,86 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+    font-family: sans-serif Arial, sans-serif;
+    color: #222;
+}
+.main-div{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    display: grid;
+}
+.title{
+max-width: 1110px;
+margin: 0 auto;
+padding: 30px 24px  40px;
+text-align: center;
+}
+.About-us{
+    font-size: 1.3rem;
+}
+
+h1, h2, h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
+.cards{
+    background-color: #f6f6f6;
+     padding: 30px 20px;
+     text-align: center;
+     height: 200px;
+    
+
+}
+.cards h4{
+text-transform: uppercase;
+}
+.cards p{
+      font-size: 0.85rem;
+    line-height: 1.7;
+    color: black;
+}
+.head{
+    text-transform: uppercase;
+} .para{
+    font-style: italic;
+    color: #9c9797;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+.cosmectic{
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+.img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+.Checklist{
+    background: #f6f6f6;
+    text-align: center;
+    padding: 100px 24px;
+    max-width: 800px;
+  margin: 60px auto;
+}
+.Checklist h2{
+    font-size: 1.9rem;
+    line-height: 1.35;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+footer{
+    background: #f6f6f6;
+    text-align: center;
+    padding: 15px 20px;
+    width: 250pxpx;
+}

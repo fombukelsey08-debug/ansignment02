@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    background: white;
+    line-height: 1.6;
+}
+.para-one{
+    background-image: url(./images/OIP\ \(3\).webp);
+    position: relative;
+    min-height: 340px;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 60px;
+    background-position: center;
+    text-align: right;
+    color: #fff;
+}
+.features{
+    background: #fcf7ed;
+    padding: 70px 60px;
+    text-align: center;
+}
+.featured-grid{
+    display: grid;
+    gap: 40px;
+    max-width: 1160px;
+    margin: 0 auto;
+    text-align: left;
+     grid-template-columns: 1fr 1fr 1fr;
+   
+    
+}
+.div-two img{
+
+height: 200px;
+margin-bottom: 24px;
+
+}
+.div-two h3{
+    font-size: 1.4rem;
+    font-weight: 700px;
+    margin-bottom: 14px;
+    text-align: center;
+}
+.div-two p{
+    color: #5c5c5c;
+    font-size: 0.88rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.wodden-product{
+    background: #fae1bb;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    padding: 30px 20px;
+    align-items: center;
+}
+.footer{
+   background: #fff;
+   padding: 30px 20px;
+   text-align: center;
+   
+
+}

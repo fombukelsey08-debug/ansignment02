@@ -1,0 +1,92 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2c2c34;
+    background: rgb(236, 236, 238);
+   
+}
+header{
+    position: absolute;
+    top: 0; 
+    left: 0;
+    right: 0;
+    z-index: 10;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3px;
+}
+nav a{
+   color: rgb(175, 29, 29);
+   text-decoration: none;
+padding: 5px ;
+color: white;
+justify-content: right;
+}
+button{
+    background: #ffffffff;
+    color: red;
+    border: none;
+    padding: 12px 12px;
+    border-radius: 6px;
+    font-weight: 800;
+    letter-spacing: 1.3;
+    cursor: pointer;
+}
+.hero{
+    position: relative;
+    min-height: 200px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+      background-image: url(.//images/download\ \(11\).webp);
+      z-index: 0;
+      color: white;
+}
+.div-one{
+    border: 1px solid #a9b7c9;
+    border-radius: 8px;
+    padding: 20px 24px;
+    background: rgba(255, 255, 255, 0.15);
+    width: 250px;
+    height: 300px;
+}
+.card{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0px;
+    margin: 0 auto;
+    padding: 20px 30px;
+    max-width: 1000px;
+
+}
+.investment{
+    text-align: center;
+    
+
+}
+.div-two{
+        display: grid;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+     grid-template-columns: 1fr 1fr 1fr;
+     
+}
+.div-two h3{
+     font-size: 1.4rem;
+    font-weight: 700px;
+    margin-bottom: 14px;
+    text-align: center;
+}
+.div-two p{
+    color: #181818;
+    font-size: 0.88rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.div-two img{
+    box-shadow: #181818;
+}
